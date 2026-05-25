@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\John\\\\ProgrammingProjects\\\\CareQueueBE\" -Force)",
+      "Bash(Select-Object -Property Name, FullName)",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\John\\\\ProgrammingProjects\\\\CareQueueBE\" -Recurse -Directory)",
+      "Bash(Select-Object -ExpandProperty FullName)",
+      "Bash(Sort-Object)",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\John\\\\ProgrammingProjects\\\\CareQueueBE\" -Recurse -Depth 2)",
+      "Bash(Select-Object FullName)",
+      "Bash(Head -50)",
+      "Bash(Select-Object Name, PSIsContainer)",
+      "Bash(php artisan *)"
+    ]
+  }
+}

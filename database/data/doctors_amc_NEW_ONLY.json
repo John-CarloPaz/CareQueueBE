@@ -1,0 +1,612 @@
+[
+  {
+    "first_name": "Pamela",
+    "last_name": "Pongco",
+    "specialization": "Pediatrics",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Pediatrics Wing",
+    "mobile": "09227344804",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Rosequiel",
+    "last_name": "Villena",
+    "specialization": "Pediatrics",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Pediatrics Wing",
+    "mobile": "09064932625",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Ana Lyn",
+    "last_name": "Mendoza",
+    "specialization": "Pediatrics",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Pediatrics Wing",
+    "mobile": "09497255518",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Jeanina Fe",
+    "last_name": "Limjoco-De Guzman",
+    "specialization": "Pediatrics",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Pediatrics Wing",
+    "mobile": "09857831123",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Maria Svetlana",
+    "last_name": "Pangilinan",
+    "specialization": "Pediatrics",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Pediatrics Wing",
+    "mobile": "09497255518",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Czarina",
+    "last_name": "Abrea",
+    "specialization": "Pediatric Nephrology",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Pediatrics Wing",
+    "mobile": "09190026182",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Hannah",
+    "last_name": "Pabustan",
+    "specialization": "Pediatrics",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Pediatrics Wing",
+    "mobile": "09913858279",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Anna Luz",
+    "last_name": "Galang-Deang",
+    "specialization": "Internal Medicine",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 201",
+    "mobile": "09296937002",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Samantha",
+    "last_name": "Pamintuan",
+    "specialization": "Internal Medicine",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 201",
+    "mobile": "09951081365",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Anjelle Roselle",
+    "last_name": "Gagui",
+    "specialization": "Internal Medicine",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 201",
+    "mobile": "09338658741",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Michael James",
+    "last_name": "Dela Cruz",
+    "specialization": "Internal Medicine",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 201",
+    "mobile": "09331942729",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Edwin",
+    "last_name": "Balajadia",
+    "specialization": "Internal Medicine",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 202",
+    "mobile": "09178428962",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Dolores Joy",
+    "last_name": "Rillera-Ocampo",
+    "specialization": "Internal Medicine",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 201",
+    "mobile": "09125266934",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Juanito",
+    "last_name": "Sangalang",
+    "specialization": "Internal Medicine",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 201",
+    "mobile": "09288096633",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Florencia",
+    "last_name": "Belmonte",
+    "specialization": "Obstetrics & Gynecology",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 101",
+    "mobile": "09436870543",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Melisa",
+    "last_name": "Lopez",
+    "specialization": "Obstetrics & Gynecology",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 101",
+    "mobile": "09436173456",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Princess May",
+    "last_name": "Estanislao-Aquino",
+    "specialization": "Obstetrics & Gynecology",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 101",
+    "mobile": "09333166936",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Shyla",
+    "last_name": "Garcia",
+    "specialization": "Obstetrics & Gynecology",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 101",
+    "mobile": "09228736877",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Love-lee Ann",
+    "last_name": "Gonzales",
+    "specialization": "Obstetrics & Gynecology",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 101",
+    "mobile": "09817390363",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Ma. Vivian",
+    "last_name": "Villarruz",
+    "specialization": "Obstetrics & Gynecology",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 101",
+    "mobile": "09338658741",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Ana Mae",
+    "last_name": "Canag-Cagalaban",
+    "specialization": "Obstetrics & Gynecology",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 101",
+    "mobile": "09857831123",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Niña Bianca",
+    "last_name": "Chua",
+    "specialization": "Obstetrics & Gynecology",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 101",
+    "mobile": "09602551815",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Federico",
+    "last_name": "Aquino",
+    "specialization": "Orthopedic Surgery",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Surgery Room A",
+    "mobile": "09338658741",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Jose",
+    "last_name": "Tranquilino",
+    "specialization": "Orthopedic Surgery",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Surgery Room A",
+    "mobile": "09602262647",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Pancho Carlo",
+    "last_name": "Tranquilino",
+    "specialization": "Orthopedic Surgery",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Surgery Room A",
+    "mobile": "09951081365",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Jae-Jegvinne",
+    "last_name": "De Guzman",
+    "specialization": "Orthopedic Surgery",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Surgery Room A",
+    "mobile": "09813846500",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Tristan",
+    "last_name": "Arellano",
+    "specialization": "Orthopedic Surgery",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Surgery Room A",
+    "mobile": "09857831123",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Nathaniel",
+    "last_name": "Soliman",
+    "specialization": "Urology",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Surgery Room B",
+    "mobile": "09194843373",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Marwin",
+    "last_name": "Manalo",
+    "specialization": "Medical Oncology",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 202",
+    "mobile": "09293458791",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Armand",
+    "last_name": "Contreras",
+    "specialization": "Ophthalmology",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "OPD Room 103",
+    "mobile": "09228391792",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Crissa Marie",
+    "last_name": "Pionela",
+    "specialization": "Ophthalmology",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "OPD Room 103",
+    "mobile": "09773336904",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Charlene",
+    "last_name": "Tablante",
+    "specialization": "Ophthalmology",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "OPD Room 103",
+    "mobile": "09334294278",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Byrone",
+    "last_name": "Mendoza",
+    "specialization": "Ophthalmology",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "OPD Room 103",
+    "mobile": "09334294278",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "James Rommet",
+    "last_name": "Luz",
+    "specialization": "Ophthalmology",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "OPD Room 103",
+    "mobile": "09334294278",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Pius Jonas",
+    "last_name": "Ocampo",
+    "specialization": "Ophthalmology",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "OPD Room 103",
+    "mobile": "09229011083",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Leonardo",
+    "last_name": "Manabat",
+    "specialization": "Internal Medicine",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 201",
+    "mobile": "09338658741",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Nino Benjamin Deang",
+    "last_name": "Limjoco",
+    "specialization": "Internal Medicine",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 201",
+    "mobile": "09685799753",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Maria Carla",
+    "last_name": "Tablante",
+    "specialization": "Internal Medicine",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 201",
+    "mobile": "09686980792",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Victor",
+    "last_name": "Valencia",
+    "specialization": "Internal Medicine",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 201",
+    "mobile": null,
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Ma. Paula Raisa",
+    "last_name": "Dela Cruz",
+    "specialization": "Internal Medicine",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 201",
+    "mobile": "09223760662",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Marizel",
+    "last_name": "Catungal-Mallari",
+    "specialization": "Internal Medicine",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 201",
+    "mobile": "09232564924",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Jacqueline",
+    "last_name": "Limjoco-Tiglao",
+    "specialization": "Internal Medicine",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 201",
+    "mobile": "09658960581",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Remar",
+    "last_name": "Domdom",
+    "specialization": "Internal Medicine",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 201",
+    "mobile": "09857831123",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Angelito",
+    "last_name": "Medina",
+    "specialization": "Internal Medicine",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Cardiology Suite",
+    "mobile": "09323880796",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Pia Pamela-Dungca",
+    "last_name": "Pasamba",
+    "specialization": "Internal Medicine",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "RVJ 201",
+    "mobile": "09696462687",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Jim Paul",
+    "last_name": "Soriano",
+    "specialization": "Dentistry",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "OPD Room 101",
+    "mobile": "09298267361",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Loreta",
+    "last_name": "Filoteo-David",
+    "specialization": "Dermatology",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "OPD Room 102",
+    "mobile": "09178667528",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Daisy",
+    "last_name": "Ismael",
+    "specialization": "Dermatology",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "OPD Room 102",
+    "mobile": "09514218120",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Ann Mitzel",
+    "last_name": "Ocampo",
+    "specialization": "Dermatology",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "OPD Room 102",
+    "mobile": "09615691958",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Nova",
+    "last_name": "Pamintuan",
+    "specialization": "Internal Medicine",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Neurology Suite",
+    "mobile": "09923769687",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Jeffrey",
+    "last_name": "Pangilinan",
+    "specialization": "Ear, Nose & Throat",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "OPD Room 101",
+    "mobile": "09613574641",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Alfred Peter Justine",
+    "last_name": "Dizon",
+    "specialization": "Ear, Nose & Throat",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "OPD Room 101",
+    "mobile": "09510557928",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Janice",
+    "last_name": "Magmanlac-Mangahas",
+    "specialization": "Ear, Nose & Throat",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "OPD Room 101",
+    "mobile": "09613574641",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Benlor",
+    "last_name": "Buendia",
+    "specialization": "Ear, Nose & Throat",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "OPD Room 101",
+    "mobile": "09613574641",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Ken",
+    "last_name": "Romero",
+    "specialization": "Ear, Nose & Throat - Head & Neck Surgery",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "OPD Room 101",
+    "mobile": "09272880479",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Gerardo",
+    "last_name": "Galang",
+    "specialization": "Surgery",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Surgery Room A",
+    "mobile": "09624951014",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Leonardo",
+    "last_name": "Dungca",
+    "specialization": "Surgery",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Surgery Room A",
+    "mobile": "09696462687",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Roy",
+    "last_name": "Diaz",
+    "specialization": "Surgery",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Surgery Room A",
+    "mobile": "09296897521",
+    "gender": "Male",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Leona Bettina",
+    "last_name": "Dungca",
+    "specialization": "Surgery",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Surgery Room A",
+    "mobile": "09696462687",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Gaea Silva",
+    "last_name": "Laquindanum",
+    "specialization": "Surgery",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Surgery Room A",
+    "mobile": "09858640393",
+    "gender": "Female",
+    "status": "OUT"
+  },
+  {
+    "first_name": "Mykhail",
+    "last_name": "Limjoco",
+    "specialization": "Surgery",
+    "hospital": "ANGELES MEDICAL CENTER",
+    "office": "Surgery Room A",
+    "mobile": "09857831123",
+    "gender": "Male",
+    "status": "OUT"
+  }
+]
