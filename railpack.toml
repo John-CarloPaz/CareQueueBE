@@ -1,0 +1,7 @@
+[build]
+# Disable automatic migrations
+# Migrations will be run manually after deployment
+
+[start]
+cmd = "php -S 0.0.0.0:8080 -t public"
+
