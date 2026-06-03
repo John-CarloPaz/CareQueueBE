@@ -1,0 +1,36 @@
+---
+# cPanel Git deployment for the CareQueue Laravel API.
+#
+# Setup model (subdomain):
+#   * This repo is cloned to the Laravel app root, e.g.  /home/USER/carequeue
+#   * The "api" subdomain's Document Root points to       /home/USER/carequeue/public
+#   * .env, vendor/ and .git therefore live OUTSIDE the web root (secure).
+#
+# These tasks run automatically after every `git push` to the cPanel repository.
+# Because the repo IS the live app, we build it in place (no files are copied).
+
+deployment:
+  tasks:
+    # --- Binaries -----------------------------------------------------------
+    # Check in cPanel "Terminal": `php -v` must be 8.2+ and `composer --version` works.
+    # If `php` resolves to the wrong version, set a full path, e.g.:
+    #     export PHP=/usr/local/bin/ea-php82
+    # If `composer` is not found, use:
+    #     export COMPOSER="php /opt/cpanel/composer/bin/composer"
+    - export PHP=php
+    - export COMPOSER=composer
+    - export COMPOSER_MEMORY_LIMIT=-1
+
+    # --- Install PHP dependencies (production, optimized autoloader) ---------
+    - /bin/echo "==> composer install"
+    - $COMPOSER install --no-interaction --no-dev --prefer-dist --optimize-autoloader
+
+    # --- Database migrations ------------------------------------------------
+    # Comment the next line out if you'd rather run migrations manually.
+    - /bin/echo "==> migrate"
+    - $PHP artisan migrate --force
+
+    # --- Rebuild production caches ------------------------------------------
+    - /bin/echo "==> optimize"
+    - $PHP artisan optimize:clear
+    - $PHP artisan optimize
